@@ -1,0 +1,45 @@
+{
+  "name": "hermes-tools",
+  "version": "1.0.0",
+  "description": "Universal tool calling framework for LLM agents — define once, call from any model",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "hermes-tools": "cli/index.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./schema": "./src/schema.js",
+    "./registry": "./src/registry.js",
+    "./executor": "./src/executor.js",
+    "./compat": "./src/compat.js",
+    "./providers": "./src/providers.js"
+  },
+  "scripts": {
+    "test": "node --test examples/basic.js",
+    "cli": "node cli/index.js"
+  },
+  "keywords": [
+    "llm",
+    "tool-calling",
+    "function-calling",
+    "ai-agent",
+    "openai",
+    "anthropic",
+    "schema",
+    "multi-model",
+    "hermes",
+    "agent-framework"
+  ],
+  "author": "Hijrah Assalam",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "src/",
+    "cli/",
+    "README.md",
+    "LICENSE"
+  ]
+}
